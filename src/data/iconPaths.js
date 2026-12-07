@@ -16,6 +16,7 @@ export var ICON_PATHS = Object.freeze({
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.1"/>',
 
   // Actions & Buttons
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   pencil: '<path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3Z"/>',
   trash: '<path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6h14ZM10 11v6M14 11v6"/>',

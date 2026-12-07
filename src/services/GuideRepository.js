@@ -1,15 +1,11 @@
 import { ServiceGuide } from '../models/ServiceGuide'
 import { guideDataByCatalogId, allGuideSources } from '../data/guides'
 import { defaultServiceCatalog } from '../data/defaultServiceCatalog'
+import { GUIDE_SECTIONS, GUIDE_INTRO_FIELDS } from '../data/guideSections'
 
 var SEARCH_SECTIONS = [
-  { key: 'summary', label: 'خلاصه' },
-  { key: 'interval', label: 'بازه سرویس' },
-  { key: 'signs', label: 'علائم' },
-  { key: 'recommendations', label: 'نکات' },
-  { key: 'alsoConsider', label: 'هم‌زمان بررسی کنید' },
-  { key: 'askMechanic', label: 'از تعمیرکار بخواهید' },
-  { key: 'warnings', label: 'هشدار' }
+  ...GUIDE_INTRO_FIELDS.map(({ key, label }) => ({ key, label })),
+  ...GUIDE_SECTIONS.map(({ key, label }) => ({ key, label }))
 ]
 
 var SNIPPET_MAX_LENGTH = 170

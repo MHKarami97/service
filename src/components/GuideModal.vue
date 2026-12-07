@@ -1,16 +1,12 @@
 <script setup>
 import { watch, onUnmounted } from 'vue'
 import { useGuide } from '../composables/useGuide'
+import { GUIDE_SECTIONS } from '../data/guideSections'
 import AppIcon from './AppIcon.vue'
 
 var { activeGuide, closeGuide } = useGuide()
 
-var SECTIONS = [
-  { key: 'recommendations', label: 'نکات انتخاب و خرید', icon: 'check-circle', color: 'text-emerald-500' },
-  { key: 'alsoConsider', label: 'بهتر است هم‌زمان بررسی/تعویض شود', icon: 'repeat', color: 'text-sky-500' },
-  { key: 'askMechanic', label: 'از تعمیرکار بخواهید', icon: 'wrench', color: 'text-amber-500' },
-  { key: 'warnings', label: 'هشدارها', icon: 'alert', color: 'text-rose-500' }
-]
+var SECTIONS = GUIDE_SECTIONS
 
 var TRUST_LABELS = {
   authoritative: 'مرجع رسمی',
@@ -88,6 +84,32 @@ onUnmounted(() => {
                 </ul>
               </section>
             </template>
+
+            <section v-if="activeGuide.sources.length" class="space-y-2">
+              <h4 class="font-semibold text-sm flex items-center gap-2">
+                <AppIcon name="info" :size="17" class="text-slate-500" />
+                <span>منابع</span>
+              </h4>
+              <ul class="space-y-1.5">
+                <li
+                  v-for="source in activeGuide.sources"
+                  :key="source.id"
+                  class="flex flex-wrap items-baseline gap-x-2 gap-y-1"
+                >
+                  <a
+                    :href="source.url"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-xs sm:text-[13px] text-brand-600 dark:text-brand-300 hover:underline leading-6"
+                  >
+                    {{ source.title }}
+                  </a>
+                  <span v-if="TRUST_LABELS[source.trust]" class="text-[10px] text-slate-400">
+                    {{ TRUST_LABELS[source.trust] }}
+                  </span>
+                </li>
+              </ul>
+            </section>
 
             <p class="text-[11px] text-slate-400 leading-5">
               این راهنما جنبه‌ی آموزشی دارد. مرجع نهایی، دفترچه‌ی راهنما و دستور سازنده‌ی وسیله شماست.

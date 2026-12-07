@@ -18,11 +18,6 @@ export var GUIDE_SOURCES_PART8 = {
     url: 'https://www.firestonecompleteautocare.com/blog/maintenance/bad-cv-axle-symptoms/',
     trust: 'trusted'
   },
-  'valeo-hard-shift': {
-    title: 'Valeo Service — Diagnosing Gear Shifting Hard',
-    url: 'https://www.valeoservice.in/en-in/techassist/technical-library/technical-videos/english-diagnosing-gear-shifting-hard',
-    trust: 'trusted'
-  },
   'onallcylinders-manual': {
     title: 'OnAllCylinders — Quick Guide to Diagnosing Manual Transmission Troubles (cites Automotive Mechanics, 10th Ed.)',
     url: 'https://www.onallcylinders.com/2016/04/15/quick-guide-diagnosing-manual-transmission-troubles/',
@@ -47,5 +42,15 @@ export var GUIDE_SOURCES_PART8 = {
     title: 'Free ASE Study Guides — Diagnosing Wheel Bearing Noise',
     url: 'https://www.freeasestudyguides.com/wheel-bearing-noise-diagnosis.html',
     trust: 'credible'
+  },
+  'michelin-wheel-vibration': {
+    title: 'Michelin — Symptom: Vibration or Shimmy (tire balance and suspension diagnosis)',
+    url: 'https://www.michelinman.com/auto/auto-tips-and-advice/tire-damage/handling-problems/symptom-vibration',
+    trust: 'trusted'
+  },
+  'michelin-balancing': {
+    title: 'Michelin — Wheel Alignment & Balancing Explained',
+    url: 'https://www.michelinman.com/auto/auto-tips-and-advice/tire-maintenance/wheel-alignment-wheel-balancing',
+    trust: 'trusted'
   }
 }

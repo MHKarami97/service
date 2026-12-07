@@ -11,6 +11,7 @@ export class ServiceGuide {
     title,
     summary = '',
     interval = '',
+    signs = [],
     recommendations = [],
     alsoConsider = [],
     askMechanic = [],
@@ -23,6 +24,7 @@ export class ServiceGuide {
     this.title = title
     this.summary = summary
     this.interval = interval
+    this.signs = Object.freeze([...signs])
     this.recommendations = Object.freeze([...recommendations])
     this.alsoConsider = Object.freeze([...alsoConsider])
     this.askMechanic = Object.freeze([...askMechanic])

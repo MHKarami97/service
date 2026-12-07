@@ -1,5 +1,7 @@
 import { carGuides } from './car'
 import { carGuidesPart2 } from './carPart2'
+import { carGuidesPart3 } from './carPart3'
+import { carGuidesPart4 } from './carPart4'
 import { motorcycleGuides } from './motorcycle'
 import { bicycleGuides } from './bicycle'
 import { bicycleGuidesPart2 } from './bicyclePart2'
@@ -14,6 +16,7 @@ import { GUIDE_SOURCES_PART4 } from './sources.part4'
 import { GUIDE_SOURCES_PART5 } from './sources.part5'
 import { GUIDE_SOURCES_PART6 } from './sources.part6'
 import { GUIDE_SOURCES_PART7 } from './sources.part7'
+import { GUIDE_SOURCES_PART8 } from './sources.part8'
 
 /**
  * Deep-merges datasets shaped as { catalogId: { serviceTypeId: guide } } so
@@ -32,6 +35,8 @@ function mergeCatalogDatasets(...datasets) {
 export var guideDataByCatalogId = mergeCatalogDatasets(
   { car: carGuides },
   { car: carGuidesPart2 },
+  { car: carGuidesPart3 },
+  { car: carGuidesPart4 },
   { motorcycle: motorcycleGuides },
   { bicycle: bicycleGuides },
   { bicycle: bicycleGuidesPart2 },
@@ -48,5 +53,6 @@ export var allGuideSources = {
   ...GUIDE_SOURCES_PART4,
   ...GUIDE_SOURCES_PART5,
   ...GUIDE_SOURCES_PART6,
-  ...GUIDE_SOURCES_PART7
+  ...GUIDE_SOURCES_PART7,
+  ...GUIDE_SOURCES_PART8
 }

@@ -37,7 +37,13 @@ export var defaultServiceCatalog = [
       { id: 'full-engine-service', title: 'سرویس کامل موتور' },
       { id: 'third-party-insurance', title: 'بیمه شخص ثالث' },
       { id: 'body-insurance', title: 'بیمه بدنه' },
-      { id: 'technical-inspection', title: 'معاینه فنی' }
+      { id: 'technical-inspection', title: 'معاینه فنی' },
+      { id: 'car-engine-noise', title: 'صدای موتور (تیک و کوبش)' },
+      { id: 'car-exhaust-noise', title: 'صدای اگزوز' },
+      { id: 'car-suspension-knock', title: 'ضربه و صدای جلوبندی' },
+      { id: 'car-power-steering-noise', title: 'صدای فرمان هیدرولیک' },
+      { id: 'car-driveshaft-ujoint', title: 'گاردان و چهارشاخ' },
+      { id: 'car-water-pump-noise', title: 'صدای پمپ آب' },
     ]
   },
   {

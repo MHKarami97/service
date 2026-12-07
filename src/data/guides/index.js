@@ -42,7 +42,7 @@ export var guideDataByCatalogId = mergeCatalogDatasets(
   { car: carGuidesPart3 },
   { car: carGuidesPart4 },
   { car: carGuidesPart5 },
-  { car: carGuidesPart5 },
+  { car: carGuidesPart6 },
   { motorcycle: motorcycleGuides },
   { bicycle: bicycleGuides },
   { bicycle: bicycleGuidesPart2 },
